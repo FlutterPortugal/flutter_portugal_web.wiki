@@ -20,4 +20,7 @@ Page should have the following:
         * Title: Meetup
         * Description: Know when is the next event
         * Button: MEET US
+* Sponsors Slider (Shows a horizontal list with the sponsor's logo.)
+    * Link
+    * Image/con
 * [Footer Widget](https://github.com/FlutterPortugal/flutter_portugal_web/wiki/Footer-Widget)
