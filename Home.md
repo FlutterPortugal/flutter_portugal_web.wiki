@@ -1,3 +1,5 @@
+This wiki contains the specification for the Flutter Portugal Website.
+
 ### Pages
 * [Home](https://github.com/FlutterPortugal/flutter_portugal_web/wiki)
 * [About](https://github.com/FlutterPortugal/flutter_portugal_web/wiki/About-Page)
