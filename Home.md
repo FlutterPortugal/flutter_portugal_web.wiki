@@ -5,6 +5,8 @@ This page is the "face" of the website, should be clear and easy to read.
 Page should have the following:
 * [Navigation Widget](https://github.com/FlutterPortugal/flutter_portugal_web/wiki/Navigation-Widget)
 * [Slider Banner Widget](https://github.com/FlutterPortugal/flutter_portugal_web/wiki/Slider-Banner-Widget)
+* Next Events
+    * Will show a max of 3 events that the community has
 * Links to community chat, events Social links
     * Link 1
         * Title: Discord
