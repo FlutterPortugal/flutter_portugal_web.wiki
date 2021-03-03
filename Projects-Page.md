@@ -2,7 +2,7 @@
 
 This page contains the projects that the community has going on.
 
-### Navigation
+### [Navigation Widget](https://github.com/FlutterPortugal/flutter_portugal_web/wiki/Navigation-Widget)
 This should get the navigation widget and highlight Projects
 
 ### Left Sidebar
@@ -36,3 +36,4 @@ Grid
 
 ### Footer
 This should get the default footer
+* [Footer Widget](https://github.com/FlutterPortugal/flutter_portugal_web/wiki/Footer-Widget)
