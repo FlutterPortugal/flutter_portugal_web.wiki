@@ -1,0 +1,39 @@
+### Articles
+
+This page contains the community verified articles.
+
+### Navigation
+This should get the navigation widget and highlight Articles
+
+### Left Sidebar
+* Search
+    * Allow users to filter the article list by title, description
+* Article Type
+    * Community
+    * Sponsored
+    * Flutter Portugal
+* Platform (Tags)
+    * Web
+    * Android
+    * IOS
+    * MAC
+    * Windows
+    * Linux
+
+### Content
+Grid
+* Sort Options
+    * ASC
+    * DESC
+    * By Name
+* Items
+    * Title
+    * Short Description
+    * Github Link
+    * Creator
+    * Date of Creation
+    * Platforms
+    * Rules
+
+### Footer
+This should get the default footer
