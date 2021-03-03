@@ -2,8 +2,10 @@
 
 This page contains the projects that the community has going on.
 
-### [Navigation Widget](https://github.com/FlutterPortugal/flutter_portugal_web/wiki/Navigation-Widget)
+### Navigation
 This should get the navigation widget and highlight Projects
+
+[Navigation Widget](https://github.com/FlutterPortugal/flutter_portugal_web/wiki/Navigation-Widget)
 
 ### Left Sidebar
 Filters
