@@ -5,6 +5,8 @@ This page contains the community verified articles.
 ### Navigation
 This should get the navigation widget and highlight Articles
 
+* [Navigation Widget](https://github.com/FlutterPortugal/flutter_portugal_web/wiki/Navigation-Widget)
+
 ### Left Sidebar
 * Search
     * Allow users to filter the article list by title, description
@@ -36,4 +38,4 @@ Grid
     * Rules
 
 ### Footer
-This should get the default footer
+* [Footer Widget](https://github.com/FlutterPortugal/flutter_portugal_web/wiki/Footer-Widget)
