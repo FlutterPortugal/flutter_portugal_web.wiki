@@ -2,6 +2,8 @@
 
 This page is the "face" of the website, should be clear and easy to read.
 
+<a href="https://ibb.co/pj1bgV1"><img src="https://i.ibb.co/60yr29y/home.png" alt="home" border="0"></a>
+
 Page should have the following:
 * [Navigation Widget](https://github.com/FlutterPortugal/flutter_portugal_web/wiki/Navigation-Widget)
 * [Slider Banner Widget](https://github.com/FlutterPortugal/flutter_portugal_web/wiki/Slider-Banner-Widget)
