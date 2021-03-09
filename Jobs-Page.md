@@ -26,8 +26,43 @@ This page should display a list of jobs and an option to create a job that will 
         *   Start date
         *   End date
         *   IsFeatured
+        *   Expertise
         *   Status
             *   Approved
             *   Denied
             *   Expired
             *   InReview
+
+```dart
+Class Jobs {
+  String title;
+  String shortDescription;
+  String jobContent;
+  List<String> mainSkills;
+  String companyName;
+  DateTime startDate;
+  DateTime endDate;
+  bool IsFeatured;
+  JobStatusEnum status;
+  ExpertiseEnum expertise;           
+}
+```
+
+
+```dart
+enum JobStatusEnum {
+  Approved,
+  Denied,
+  Expired,
+  InReview,
+}
+```
+
+
+```dart
+enum Expertise {
+  Junior,
+  MidWeight,
+  Senior,
+}
+```
