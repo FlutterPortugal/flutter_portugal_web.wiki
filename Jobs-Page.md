@@ -34,7 +34,7 @@ This page should display a list of jobs and an option to create a job that will 
             *   InReview
 
 ```dart
-class Jobs {
+class Job {
   String title;
   String shortDescription;
   String jobContent;
